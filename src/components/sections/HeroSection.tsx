@@ -89,12 +89,8 @@ export function HeroSection() {
           </dl>
         </motion.div>
 
-        {/* Right: Spatial Window framing the real-time moving 3D Liquid-Titanium Sculpture */}
-        <div className="hidden min-h-[26rem] flex-col items-end justify-end lg:col-span-5 lg:flex">
-          <div className="obsidian-glass rounded-xl px-3.5 py-2 font-mono text-xs font-medium text-slate-200">
-            {UI_COPY.hero.spatialHint[locale]}
-          </div>
-        </div>
+        {/* Right: Clean spatial window framing the real-time moving 3D sculpture */}
+        <div className="hidden min-h-[26rem] lg:col-span-5 lg:block" aria-hidden="true" />
       </div>
     </section>
   );

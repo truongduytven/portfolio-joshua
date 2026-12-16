@@ -110,17 +110,22 @@ function LiquidTitaniumSculpture({ isPaused }: { isPaused: boolean }) {
     const t = state.clock.elapsedTime;
     const s = scrollRef.current;
 
-    // Smoothly glide from Hero showcase into deeper atmospheric space while scrolling so cards stay effortlessly readable
-    const targetX = THREE.MathUtils.lerp(baseX, isWide ? 2.6 : 0, Math.min(1, s * 2.2));
+    // Smoothly shrink and sweep diagonally from right to left across the viewport as user scrolls
+    const easedScroll = Math.min(1, s * 1.15);
+    const targetX = THREE.MathUtils.lerp(
+      baseX,
+      isWide ? -2.95 : -0.95,
+      easedScroll
+    );
     const targetY =
-      THREE.MathUtils.lerp(baseY, -0.45, Math.min(1, s * 2.0)) +
+      THREE.MathUtils.lerp(baseY, -0.35, Math.min(1, s * 1.6)) +
       Math.sin(t * 0.9) * 0.12 +
       pointerRef.current.y * 0.24;
-    const targetZ = THREE.MathUtils.lerp(0.15, -4.4, Math.min(1, s * 2.4));
+    const targetZ = THREE.MathUtils.lerp(0.15, -3.8, Math.min(1, s * 1.8));
     const targetScale = THREE.MathUtils.lerp(
       baseScale,
-      baseScale * 0.68,
-      Math.min(1, s * 2.2)
+      baseScale * 0.64,
+      Math.min(1, s * 1.8)
     );
 
     const k = Math.min(1, delta * 3.0);

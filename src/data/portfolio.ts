@@ -62,8 +62,8 @@ export const PROFILE = {
   domain: "InsurTech",
   email: "duyvo1066@gmail.com",
   githubUrl: "https://github.com/truongduytven",
-  // Replace with "/avatar.jpg" in /public whenever you want to use a custom portrait
-  avatarUrl: "https://avatars.githubusercontent.com/u/122381057?v=4",
+  // Upright executive studio cutout portrait (subtle downward chin tuck)
+  avatarUrl: "/avatar-cutout-v9.png",
   // Optional: set to "/cv.pdf" after placing your CV in /public/cv.pdf
   cvUrl: null as string | null,
   // Optional: add your LinkedIn URL here when ready

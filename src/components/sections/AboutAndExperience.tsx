@@ -31,52 +31,72 @@ export function AboutAndExperience() {
           </motion.div>
 
           <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-12">
-            {/* Profile Glass Card */}
-            <SpatialCard className="p-6 lg:col-span-4" tiltStrength={5}>
-              <div className="flex flex-col items-start gap-5">
-                <div className="relative h-24 w-24 overflow-hidden rounded-2xl border border-sky-300/30 bg-slate-900 shadow-[0_0_24px_rgba(56,189,248,0.18)]">
+            {/* Editorial Studio Portrait Card */}
+            <SpatialCard className="overflow-hidden p-0 lg:col-span-4" tiltStrength={4}>
+              <div className="flex h-full flex-col">
+                {/* Studio Cutout Portrait Stage */}
+                <div className="relative aspect-[4/4.2] w-full overflow-hidden bg-[#070a13]">
+                  {/* Subtle architectural grid & volumetric cyan-indigo studio halo behind subject */}
+                  <div
+                    aria-hidden="true"
+                    className="spatial-grid absolute inset-0 opacity-45"
+                  />
+                  <div
+                    aria-hidden="true"
+                    className="absolute inset-0 bg-[radial-gradient(circle_at_32%_38%,rgba(56,189,248,0.22),rgba(99,102,241,0.12)_42%,transparent_72%)]"
+                  />
+
                   <Image
                     src={PROFILE.avatarUrl}
                     alt={PROFILE.fullName}
                     fill
-                    sizes="96px"
-                    className="object-cover"
+                    sizes="(max-width: 1024px) 90vw, 360px"
+                    className="object-contain object-bottom px-4 pt-4 drop-shadow-[0_12px_32px_rgba(56,189,248,0.18)]"
                   />
-                </div>
 
-                <div>
-                  <h3 className="text-lg font-semibold text-white">
-                    {PROFILE.fullName}
-                  </h3>
-                  <p className="mt-0.5 font-mono text-xs text-sky-300">
-                    @{PROFILE.handle}
-                  </p>
-                </div>
-
-                <ul className="w-full space-y-2.5 border-t border-white/12 pt-4 text-sm font-medium text-slate-200">
-                  <li className="flex items-center gap-2.5">
-                    <Building2
-                      className="h-4 w-4 shrink-0 text-indigo-300"
-                      aria-hidden="true"
-                    />
-                    <span>{PROFILE.domain} · {EXPERIENCE.period[locale]}</span>
-                  </li>
-                  <li className="flex items-center gap-2.5">
-                    <GraduationCap
-                      className="h-4 w-4 shrink-0 text-sky-300"
-                      aria-hidden="true"
-                    />
-                    <span>{PROFILE.education.school}</span>
-                  </li>
-                </ul>
-
-                <blockquote className="w-full rounded-xl border border-white/12 bg-white/[0.04] p-3.5 text-xs font-medium italic text-slate-200">
-                  <Quote
-                    className="mb-1.5 h-3.5 w-3.5 text-sky-400"
+                  {/* Seamless obsidian gradient blend into card body */}
+                  <div
                     aria-hidden="true"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#090c16] via-[#090c16]/65 to-transparent"
                   />
-                  &ldquo;{PROFILE.quote[locale]}&rdquo;
-                </blockquote>
+                </div>
+
+                {/* Profile Metadata & Quote */}
+                <div className="flex flex-1 flex-col justify-between gap-4 p-6 pt-2">
+                  <div>
+                    <h3 className="text-xl font-bold text-white">
+                      {PROFILE.fullName}
+                    </h3>
+                    <p className="mt-0.5 font-mono text-xs font-medium text-sky-300">
+                      @{PROFILE.handle}
+                    </p>
+                  </div>
+
+                  <ul className="w-full space-y-2.5 border-t border-white/12 pt-4 text-sm font-medium text-slate-200">
+                    <li className="flex items-center gap-2.5">
+                      <Building2
+                        className="h-4 w-4 shrink-0 text-indigo-300"
+                        aria-hidden="true"
+                      />
+                      <span>{PROFILE.domain} · {EXPERIENCE.period[locale]}</span>
+                    </li>
+                    <li className="flex items-center gap-2.5">
+                      <GraduationCap
+                        className="h-4 w-4 shrink-0 text-sky-300"
+                        aria-hidden="true"
+                      />
+                      <span>{PROFILE.education.school}</span>
+                    </li>
+                  </ul>
+
+                  <blockquote className="w-full rounded-xl border border-white/12 bg-white/[0.04] p-3.5 text-xs font-medium italic text-slate-200">
+                    <Quote
+                      className="mb-1.5 h-3.5 w-3.5 text-sky-400"
+                      aria-hidden="true"
+                    />
+                    &ldquo;{PROFILE.quote[locale]}&rdquo;
+                  </blockquote>
+                </div>
               </div>
             </SpatialCard>
 
