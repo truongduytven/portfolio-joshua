@@ -43,7 +43,7 @@ export function AboutAndExperience() {
                   />
                   <div
                     aria-hidden="true"
-                    className="absolute inset-0 bg-[radial-gradient(circle_at_32%_38%,rgba(56,189,248,0.22),rgba(99,102,241,0.12)_42%,transparent_72%)]"
+                    className="absolute inset-0 bg-[radial-gradient(circle_at_68%_38%,rgba(56,189,248,0.22),rgba(99,102,241,0.12)_42%,transparent_72%)]"
                   />
 
                   <Image

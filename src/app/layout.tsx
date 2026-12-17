@@ -49,7 +49,10 @@ export default function RootLayout({
       lang="en"
       className={`${jakarta.variable} ${jetbrains.variable} dark`}
     >
-      <body className="min-h-dvh antialiased selection:bg-sky-400/25 selection:text-sky-100">
+      <body
+        suppressHydrationWarning
+        className="min-h-dvh antialiased selection:bg-sky-400/25 selection:text-sky-100"
+      >
         <PortfolioProvider>{children}</PortfolioProvider>
       </body>
     </html>

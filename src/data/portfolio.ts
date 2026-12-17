@@ -62,8 +62,8 @@ export const PROFILE = {
   domain: "InsurTech",
   email: "duyvo1066@gmail.com",
   githubUrl: "https://github.com/truongduytven",
-  // Upright executive studio cutout portrait (subtle downward chin tuck)
-  avatarUrl: "/avatar-cutout-v9.png",
+  // Seamless wider-shoulder executive studio cutout portrait
+  avatarUrl: "/avatar-portrait-final.png",
   // Optional: set to "/cv.pdf" after placing your CV in /public/cv.pdf
   cvUrl: null as string | null,
   // Optional: add your LinkedIn URL here when ready
@@ -287,8 +287,8 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     year: "2026",
     category: "fullstack",
     tagline: {
-      en: "Multi-scenario HTTP Mock API Workbench with PostgreSQL persistence",
-      vi: "Bàn làm việc tạo Mock HTTP API đa kịch bản kèm lưu trữ PostgreSQL",
+      en: "HTTP Mock API workbench for frontend, mobile, and QA teams. Eliminates waiting on backend APIs by letting clients share live URLs with switchable scenarios, status codes, latency, and stateful PostgreSQL CRUD.",
+      vi: "Công cụ tạo Mock HTTP API cho đội Frontend, Mobile và QA. Giải quyết tình trạng chờ backend bằng URL dùng chung hỗ trợ đổi kịch bản, mã lỗi, độ trễ và đọc ghi dữ liệu trực tiếp trên PostgreSQL.",
     },
     summary: {
       en: "Developer workbench for spinning up instant HTTP endpoints for Web, React Native, Bruno, and Postman. Supports dynamic scenarios, configurable latency/status codes, and live stateful CRUD backed by PostgreSQL.",
@@ -320,8 +320,8 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     year: "2026",
     category: "fullstack",
     tagline: {
-      en: "Personal Operating System unified with interactive 3D WebGL",
-      vi: "Hệ thống Quản trị Cá nhân tích hợp đồ họa 3D WebGL tương tác",
+      en: "Personal Operating System with interactive 3D WebGL for knowledge workers. Solves tool fragmentation by unifying tasks, timelines, notes, documents, and a PIN-protected personal vault in one workspace.",
+      vi: "Hệ thống quản trị cá nhân tích hợp 3D WebGL dành cho người làm việc đa tác vụ. Giải quyết sự phân mảnh công cụ bằng cách gom công việc, dòng thời gian, ghi chú, tài liệu và két bảo mật PIN về một nơi.",
     },
     summary: {
       en: "An all-in-one personal operating system combining task management, timelines, notes, knowledge library, documents, and an encrypted personal vault inside a spatial 3D WebGL interface.",
@@ -357,8 +357,8 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     year: "2026",
     category: "finance",
     tagline: {
-      en: "Personal cash-flow forecasting & wealth management in Quiet Luxury style",
-      vi: "Quản trị và dự báo dòng tiền cá nhân phong cách Quiet Luxury",
+      en: "Minimalist wealth and cash-flow forecasting app for individuals planning long-term finances. Helps set spending limits, automate savings allocations from income, and project future account balances clearly.",
+      vi: "Ứng dụng quản trị và dự báo dòng tiền phong cách Quiet Luxury cho cá nhân lập kế hoạch tài chính. Giúp đặt hạn mức chi tiêu, tự động trích quỹ tích lũy từ thu nhập và dự báo số dư tương lai.",
     },
     summary: {
       en: "A minimalist personal finance and cash-flow forecasting application designed around spending limits, automated savings allocations from income streams, and future balance projections.",
@@ -390,8 +390,8 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     year: "2026",
     category: "finance",
     tagline: {
-      en: "Mobile-first expense tracker built on a Locked Weekly Budget philosophy",
-      vi: "Ứng dụng chi tiêu ưu tiên di động theo triết lý Ngân sách Tuần Cố định",
+      en: "Mobile-first personal expense tracker for everyday budgeters. Solves budget overspending through a Locked Weekly Budget model with zero rollover, answering 'How much can I spend this week?' at a glance.",
+      vi: "Ứng dụng ghi chép chi tiêu ưu tiên di động cho người muốn kiểm soát tiền hằng ngày. Giải quyết tình trạng vung tay quá trán bằng nguyên tắc Ngân sách Tuần Cố định không dồn tiền, nhìn là biết ngay tuần này còn bao nhiêu.",
     },
     summary: {
       en: "Designed to answer one daily question effortlessly: 'How much can I spend this week?' Uses independent weekly budgets with zero rollover friction for sustainable everyday tracking.",
@@ -423,8 +423,8 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     year: "2026",
     category: "product",
     tagline: {
-      en: "Interactive restaurant picker with slot-machine physics & flashcard discovery",
-      vi: "Bộ chọn quán ăn tương tác với máy quay ngẫu nhiên và chế độ lướt thẻ",
+      en: "Interactive restaurant picker for friend groups, couples, and families. Solves the daily 'What should we eat?' debate with a slot-machine randomizer, Web Audio effects, flashcard swiping, and saved favorites.",
+      vi: "Ứng dụng chọn quán ăn tương tác cho nhóm bạn, cặp đôi và gia đình. Giải quyết câu hỏi 'Hôm nay ăn gì?' qua vòng quay ngẫu nhiên kèm âm thanh Web Audio, lướt thẻ flashcard và lưu danh sách quán yêu thích.",
     },
     summary: {
       en: "Solves the daily 'What should we eat today?' dilemma for friends and couples using an interactive slot-machine randomizer, synthesized Web Audio API feedback, flashcard swiping, and saved favorites.",
@@ -456,8 +456,8 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     year: "2025",
     category: "product",
     tagline: {
-      en: "Secondhand fashion e-commerce platform paired with a dedicated Admin portal",
-      vi: "Nền tảng thương mại điện tử thời trang secondhand kèm cổng quản trị Admin",
+      en: "Secondhand fashion e-commerce platform for vintage shoppers and store operators. Pairs a responsive customer storefront (collections, search, wishlist, cart) with a dedicated Admin management portal.",
+      vi: "Nền tảng thương mại điện tử thời trang secondhand cho người mua đồ tuyển chọn và chủ cửa hàng. Kết hợp trang mua sắm (bộ sưu tập, tìm kiếm, yêu thích, giỏ hàng) cùng cổng quản trị Admin riêng biệt.",
     },
     summary: {
       en: "A modern responsive e-commerce storefront for curated secondhand fashion featuring brand showcases, product browsing, wishlist, shopping cart, and a companion Admin management web application.",
